@@ -1,0 +1,65 @@
+/* =====================
+   General Responsive Fixes
+   ===================== */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .services, .vehicles {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .cta button {
+    width: 100%;
+  }
+}
+
+/* =====================
+   Call to Action Buttons
+   ===================== */
+button, .cta-btn {
+  background: #e63946;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover, .cta-btn:hover {
+  background: #d62828;
+  transform: scale(1.05);
+}
+
+/* =====================
+   Vehicle Cards
+   ===================== */
+.vehicle-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  text-align: center;
+}
+
+.vehicle-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
